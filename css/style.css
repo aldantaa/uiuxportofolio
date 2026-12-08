@@ -183,9 +183,15 @@ dialog.lb::backdrop{background:rgba(8,18,38,.9)}
 @media (max-width:640px){.lb-inner{padding:72px 12px 24px}.lb-prev,.lb-next{top:auto;bottom:16px;transform:none}.lb-prev{left:calc(50% - 56px)}.lb-next{right:calc(50% - 56px)}}
 
 /* ---------- wireframe low-fidelity ---------- */
-.filters[hidden],.grid-screens[hidden],.wf-boards[hidden]{display:none}
+.filters[hidden],.grid-screens[hidden],.wf-boards[hidden],.wf-preview[hidden],.wf-drawer[hidden]{display:none}
 .wf-spec{margin-top:20px}
-.wf-controls{margin-top:40px;display:flex;flex-direction:column;gap:12px}
+.wf-preview{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px;margin-top:36px}
+@media (max-width:920px){.wf-preview{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:540px){.wf-preview{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.wf-actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px 18px;margin-top:28px}
+.wf-actions-note{font-size:14px;color:var(--muted)}
+.wf-actions-end{margin-top:36px}
+.wf-controls{margin-top:36px;display:flex;flex-direction:column;gap:12px}
 .wf-controls .filters{margin-top:0}
 .wf-modes button[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:var(--ink)}
 .wf-shot img{background:var(--white)}

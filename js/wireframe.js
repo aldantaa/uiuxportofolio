@@ -160,14 +160,66 @@
     }))
   );
 
+  const previewEl = $("wf-preview");
+  const toggleBtn = $("wf-toggle");
+  const collapseBtn = $("wf-collapse");
+  const actionsNote = $("wf-actions-note");
+  const drawerEl = $("wf-drawer");
   const modeBar = $("wf-modes");
   const filterBar = $("wf-filters");
   const gridEl = $("wf-grid");
   const boardsEl = $("wf-boards");
   const ideasEl = $("wf-ideas");
 
+  let expanded = false;
   let mode = "screens"; // "screens" | "boards"
   let activeFlow = "all";
+
+  /* Preview: 6 layar perwakilan (1 per alur) */
+  const PREVIEW_CODES = ["01.01", "02.02", "03.02", "04.01", "05.01", "06.01"];
+  const PREVIEW_SCREENS = PREVIEW_CODES
+    .map(c => ALL_SCREENS.find(s => s.code === c))
+    .filter(Boolean);
+
+  if (previewEl) {
+    previewEl.innerHTML = PREVIEW_SCREENS.map((s, i) =>
+      `<button type="button" class="shot wf-shot" data-preview="${i}">` +
+      `<img src="${esc(s.src)}" alt="${esc(s.code + " " + s.title)}" loading="lazy">` +
+      `<b>${esc(s.title)}</b>` +
+      `<small>${esc(s.flowLabel)}</small>` +
+      `</button>`
+    ).join("");
+
+    previewEl.addEventListener("click", e => {
+      const b = e.target.closest("[data-preview]"); if (!b || !window.openLightbox) return;
+      window.openLightbox(
+        PREVIEW_SCREENS.map(v => ({
+          src: v.src,
+          cap: `${v.code} · ${v.title} (${v.flowLabel})` + (v.note ? ` — ${v.note}` : "")
+        })),
+        +b.dataset.preview
+      );
+    });
+  }
+
+  function setExpanded(next){
+    expanded = next;
+    if (drawerEl) drawerEl.hidden = !expanded;
+    if (previewEl) previewEl.hidden = expanded;
+    if (actionsNote) actionsNote.hidden = expanded;
+    if (toggleBtn) {
+      toggleBtn.setAttribute("aria-expanded", String(expanded));
+      toggleBtn.textContent = expanded ? "Sembunyikan wireframe" : `Lihat semua wireframe (${ALL_SCREENS.length} layar)`;
+      toggleBtn.classList.toggle("btn-primary", !expanded);
+      toggleBtn.classList.toggle("btn-line", expanded);
+    }
+  }
+
+  if (toggleBtn) toggleBtn.addEventListener("click", () => setExpanded(!expanded));
+  if (collapseBtn) collapseBtn.addEventListener("click", () => {
+    setExpanded(false);
+    root.scrollIntoView({ behavior: "smooth", block: "start" });
+  });
 
   /* Render mode switcher */
   modeBar.innerHTML =
@@ -282,4 +334,5 @@
   });
 
   applyView();
+  setExpanded(false);
 })();

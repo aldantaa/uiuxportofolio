@@ -167,16 +167,28 @@
         </div>
       </div>
 
-      <div class="wf-controls">
-        <div class="filters wf-modes" id="wf-modes" role="group" aria-label="Mode tampilan wireframe"></div>
-        <div class="filters wf-filters" id="wf-filters" role="group" aria-label="Filter alur wireframe"></div>
+      <div class="wf-preview" id="wf-preview"></div>
+      <div class="wf-actions">
+        <button type="button" class="btn btn-primary" id="wf-toggle" aria-expanded="false" aria-controls="wf-drawer">Lihat semua wireframe (42 layar)</button>
+        <span class="wf-actions-note" id="wf-actions-note">Menampilkan 6 cuplikan perwakilan dari 6 alur utama.</span>
       </div>
 
-      <div class="grid-screens" id="wf-grid"></div>
-      <div class="wf-boards" id="wf-boards" hidden></div>
+      <div class="wf-drawer" id="wf-drawer" hidden>
+        <div class="wf-controls">
+          <div class="filters wf-modes" id="wf-modes" role="group" aria-label="Mode tampilan wireframe"></div>
+          <div class="filters wf-filters" id="wf-filters" role="group" aria-label="Filter alur wireframe"></div>
+        </div>
 
-      <h3 class="sub">Ide yang diwujudkan</h3>
-      <div class="ideas-grid" id="wf-ideas"></div>
+        <div class="grid-screens" id="wf-grid"></div>
+        <div class="wf-boards" id="wf-boards" hidden></div>
+
+        <h3 class="sub">Ide yang diwujudkan</h3>
+        <div class="ideas-grid" id="wf-ideas"></div>
+
+        <div class="wf-actions wf-actions-end">
+          <button type="button" class="btn btn-line" id="wf-collapse">Tutup wireframe</button>
+        </div>
+      </div>
     </div>
   </section>
 

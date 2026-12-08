@@ -16,7 +16,7 @@
   function mount(){
     if (!frame){
       frame = document.createElement("iframe");
-      frame.title = "Prototype Cashierÿ"; frame.allowFullscreen = true;
+      frame.title = "Prototype Cashieryn"; frame.allowFullscreen = true;
       $("screen").appendChild(frame);
       const s = $("start"); if (s) s.remove();
     }

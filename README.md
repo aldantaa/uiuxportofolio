@@ -1,6 +1,6 @@
-# Portofolio · Studi kasus Cashierÿ
+# Portofolio · Studi kasus Cashieryn
 
-Website portofolio satu halaman (HTML statis, tanpa build step) untuk studi kasus Cashierÿ,
+Website portofolio satu halaman (HTML statis, tanpa build step) untuk studi kasus Cashieryn,
 lengkap dengan prototype Figma yang bisa dicoba.
 
 ## Yang perlu Anda isi

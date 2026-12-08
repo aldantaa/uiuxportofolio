@@ -42,3 +42,21 @@ function buildNav(){
   stripe();
 }
 buildNav();
+
+/* Efek hold interaktif (mouse/sentuh tahan) untuk elemen utama */
+const HOLD_SEL = ".btn,.filters button,.shot,.sw,.role,.decisions > div,.idea-card,.wf-board,.chips span,.comps span,.radii span,.phone,.hero h1";
+let heldEl = null;
+function releaseHold(){
+  if (heldEl){ heldEl.classList.remove("is-holding"); heldEl = null; }
+}
+document.addEventListener("pointerdown", e => {
+  if (e.button && e.button !== 0) return;
+  const target = e.target.closest(HOLD_SEL);
+  if (!target) return;
+  releaseHold();
+  heldEl = target;
+  heldEl.classList.add("is-holding");
+});
+["pointerup","pointercancel","pointerleave","scroll"].forEach(ev =>
+  window.addEventListener(ev, releaseHold, { passive:true })
+);

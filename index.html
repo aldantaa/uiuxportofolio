@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cashierÿ · Studi kasus UI/UX · Wildhan Ananta</title>
+<meta name="description" content="Studi kasus Cashierÿ: aplikasi kasir dan pencatatan keuangan untuk pemilik toko kecil. Rancangan UI/UX dan prototype yang bisa dicoba.">
+<meta property="og:title" content="Cashierÿ · Studi kasus UI/UX">
+<meta property="og:description" content="Aplikasi kasir dan pencatatan keuangan untuk pemilik toko kecil.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%23FFBF00'/%3E%3Ctext x='50' y='68' font-size='58' font-family='Arial' font-weight='700' text-anchor='middle' fill='%23102649'%3EC%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="me" href="#atas" id="me-name">Wildhan Ananta</a>
+    <nav id="nav" aria-label="Navigasi halaman"></nav>
+  </div>
+</header>
+
+<main id="atas">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <h1>Cashierÿ</h1>
+      <p class="tagline">Aplikasi kasir dan pencatatan keuangan untuk pemilik toko kecil.</p>
+      <dl class="meta">
+        <div><dt>Jenis</dt><dd>Studi kasus UI/UX</dd></div>
+        <div><dt>Peran</dt><dd>Desain UI/UX</dd></div>
+        <div><dt>Platform</dt><dd>Aplikasi ponsel</dd></div>
+        <div><dt>Alat</dt><dd>Figma</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- PROFIL (otomatis tampil jika diisi di js/content.js) -->
+  <section class="block" id="profil" data-nav="Profil" hidden>
+    <div class="wrap">
+      <div class="cols"><h2>Profil proyek</h2><div id="profil-body"></div></div>
+    </div>
+  </section>
+
+  <!-- LATAR -->
+  <section class="block" id="latar">
+    <div class="wrap cols">
+      <h2>Satu toko, banyak catatan</h2>
+      <div class="prose">
+        <p>Di toko kecil, penjualan, uang toko, dan uang pribadi sering dicatat di tempat yang berbeda. Akibatnya pemilik sulit menjawab pertanyaan yang sederhana: hari ini untung berapa, dan uang toko tersisa berapa.</p>
+        <p>Cashierÿ menyatukannya. Kasir mencatat transaksi tunai, QRIS, dan transfer. Pemilik membuka dasbor untuk melihat laba, mengelola Dana Toko, dan memisahkan uang pribadi dari uang usaha.</p>
+        <p class="soft">Studi kasus ini membahas rancangan antarmukanya: dua peran, alur dari login sampai laporan, dan sistem desain yang menyatukan lebih dari lima puluh layar.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- EMPATHIZE / DEFINE / IDEATE (otomatis tampil jika diisi di js/content.js) -->
+  <section class="block" id="empathize" data-nav="Empathize" hidden>
+    <div class="wrap">
+      <div class="cols"><h2>Empathize: memahami pengguna</h2><div class="prose" id="empathize-intro"></div></div>
+      <div id="empathize-body"></div>
+    </div>
+  </section>
+
+  <section class="block" id="define" data-nav="Define" hidden>
+    <div class="wrap">
+      <div class="cols"><h2>Define: merumuskan masalah</h2><div class="prose" id="define-intro"></div></div>
+      <div id="define-body"></div>
+    </div>
+  </section>
+
+  <section class="block" id="ideate" data-nav="Ideate" hidden>
+    <div class="wrap">
+      <div class="cols"><h2>Ideate: merancang solusi</h2><div class="prose" id="ideate-intro"></div></div>
+      <div id="ideate-body"></div>
+    </div>
+  </section>
+
+  <!-- PERAN -->
+  <section class="block" id="peran" data-nav="Rancangan">
+    <div class="wrap">
+      <div class="cols">
+        <h2>Dua peran, satu aplikasi</h2>
+        <div class="prose"><p>Setelah login, pengguna memilih akses sebagai pemilik usaha atau kasir. Masing-masing masuk dengan PIN dan langsung melihat hal yang perlu dikerjakan.</p></div>
+      </div>
+      <div class="roles">
+        <div class="role">
+          <h3>Pemilik usaha</h3>
+          <p>Melihat gambaran keuangan dan mengatur toko.</p>
+          <ul>
+            <li>Dasbor dan laba per hari, minggu, dan bulan</li>
+            <li>Laporan keuangan bulanan dan tahunan</li>
+            <li>Dana Toko dan kategori pengeluaran</li>
+            <li>Pencatatan uang pribadi dan riwayatnya</li>
+            <li>Kelola kasir dan pengaturan toko</li>
+          </ul>
+        </div>
+        <div class="role">
+          <h3>Kasir</h3>
+          <p>Mencatat penjualan dengan cepat, tanpa akses ke keuangan pemilik.</p>
+          <ul>
+            <li>Masuk dengan PIN dan ganti kasir aktif</li>
+            <li>Transaksi tunai, QRIS, dan transfer</li>
+            <li>Tambah, ubah, dan hapus barang</li>
+            <li>Riwayat transaksi hari ini dan kemarin</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LAYAR -->
+  <section class="block" id="layar">
+    <div class="wrap">
+      <div class="cols">
+        <h2>Peta layar</h2>
+        <div class="prose"><p>Layar dikelompokkan menurut tugas pengguna, bukan menurut jenis halaman, supaya alurnya mudah ditelusuri dari awal sampai akhir.</p></div>
+      </div>
+      <div class="map">
+        <div class="map-row"><div><h3>Akses</h3><p>Masuk dan memilih peran</p></div>
+          <div class="chips"><span>Registrasi akun toko</span><span>Login</span><span>Pemilihan akses</span><span>PIN pemilik</span><span>PIN kasir</span></div></div>
+        <div class="map-row"><div><h3>Laporan</h3><p>Pemilik</p></div>
+          <div class="chips"><span>Dasbor &amp; stok</span><span>Laba hari ini</span><span>Laba minggu ini</span><span>Laba bulan ini</span><span>Pilihan jenis laporan</span><span>Keuangan bulanan</span><span>Keuangan tahunan</span></div></div>
+        <div class="map-row"><div><h3>Uang toko dan pribadi</h3><p>Pemilik</p></div>
+          <div class="chips"><span>Dana Toko</span><span>Kategori lainnya</span><span>Edit dan hapus dana</span><span>Pencatatan uang pribadi</span><span>Riwayat uang pribadi</span><span>Edit dan hapus catatan</span></div></div>
+        <div class="map-row"><div><h3>Toko dan tim</h3><p>Pemilik</p></div>
+          <div class="chips"><span>Pengaturan toko</span><span>Profil dan password</span><span>Daftar kasir</span><span>Tambah kasir</span><span>Edit kasir</span><span>Nonaktifkan kasir</span><span>Ganti kasir aktif</span></div></div>
+        <div class="map-row"><div><h3>Kasir</h3><p>Transaksi dan barang</p></div>
+          <div class="chips"><span>Kasir tunai</span><span>Kasir QRIS</span><span>Kasir transfer</span><span>Tambah barang manual</span><span>Edit barang</span><span>Hapus barang</span></div></div>
+        <div class="map-row"><div><h3>Riwayat &amp; tutup kasir</h3><p>Transaksi dan rekonsiliasi</p></div>
+          <div class="chips"><span>Riwayat per sesi</span><span>Hari ini</span><span>Kemarin</span><span>Pilih tanggal</span><span>Tanggal terpilih</span><span>Tutup kasir</span><span>Konfirmasi tutup kasir</span><span>Berhasil tutup kasir</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KEPUTUSAN -->
+  <section class="block" id="keputusan">
+    <div class="wrap">
+      <div class="cols">
+        <h2>Keputusan rancangan</h2>
+        <div class="prose"><p>Empat hal yang membentuk alur aplikasi ini.</p></div>
+      </div>
+      <div class="decisions">
+        <div><h3>PIN untuk tiap peran</h3><p>Pemilik dan kasir masuk lewat PIN masing-masing, sehingga kasir bisa berganti cepat di perangkat yang sama dan keuangan pemilik tetap terpisah.</p></div>
+        <div><h3>Tiga metode bayar, satu pola</h3><p>Tunai, QRIS, dan transfer memakai kerangka layar yang sama dengan pilihan metode berbentuk chip, jadi kasir tidak perlu belajar tiga alur berbeda.</p></div>
+        <div><h3>Laba dalam tiga rentang waktu</h3><p>Hari ini, minggu ini, dan bulan ini ditampilkan dengan tab periode yang konsisten, lalu laporan bulanan dan tahunan untuk gambaran yang lebih panjang.</p></div>
+        <div><h3>Konfirmasi sebelum menghapus</h3><p>Hapus data dana, uang pribadi, barang, dan menonaktifkan kasir selalu lewat layar konfirmasi sendiri, supaya tidak ada yang hilang karena salah ketuk.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WIREFRAME LOW-FIDELITY -->
+  <section class="block" id="wireframe" data-nav="Wireframe">
+    <div class="wrap">
+      <div class="cols">
+        <h2>Wireframe low-fidelity</h2>
+        <div class="prose">
+          <p>Wireframe aplikasi kasir dan keuangan toko yang memetakan 8 layar awal beserta kelanjutan 42 layar dalam 6 alur utama sebelum masuk ke tahap visual.</p>
+          <div class="chips wf-spec">
+            <span>42 layar</span>
+            <span>6 alur utama</span>
+            <span>Pemilik: password · Kasir: PIN</span>
+            <span>Low-fidelity</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="wf-controls">
+        <div class="filters wf-modes" id="wf-modes" role="group" aria-label="Mode tampilan wireframe"></div>
+        <div class="filters wf-filters" id="wf-filters" role="group" aria-label="Filter alur wireframe"></div>
+      </div>
+
+      <div class="grid-screens" id="wf-grid"></div>
+      <div class="wf-boards" id="wf-boards" hidden></div>
+
+      <h3 class="sub">Ide yang diwujudkan</h3>
+      <div class="ideas-grid" id="wf-ideas"></div>
+    </div>
+  </section>
+
+  <!-- SISTEM DESAIN -->
+  <section class="block" id="desain">
+    <div class="wrap">
+      <div class="cols">
+        <h2>Sistem desain</h2>
+        <div class="prose"><p>Warna kuning khas Cashierÿ dipakai untuk aksi utama. Teks memakai biru tua, bukan hitam, supaya tetap nyaman dibaca di atas kuning.</p></div>
+      </div>
+      <div class="swatches" id="swatches"></div>
+
+      <div class="specimen">
+        <ul class="type-list" aria-label="Skala tipografi Inter">
+          <li><span style="font-size:32px;font-weight:700">Heading 1</span><small>32 px · Bold</small></li>
+          <li><span style="font-size:24px;font-weight:700">Heading 2</span><small>24 px · Bold</small></li>
+          <li><span style="font-size:20px;font-weight:600">Heading 3</span><small>20 px · Semi Bold</small></li>
+          <li><span style="font-size:16px;font-weight:600">Heading 4</span><small>16 px · Semi Bold</small></li>
+          <li><span style="font-size:14px;font-weight:400">Teks isi</span><small>14 px · Regular</small></li>
+          <li><span style="font-size:12px;font-weight:500">Keterangan</span><small>12 px · Medium</small></li>
+        </ul>
+        <div class="tokens">
+          <div><h3>Sudut</h3><div class="radii"><span style="border-radius:8px">8</span><span style="border-radius:12px">12</span><span style="border-radius:20px">20</span></div><p>8 untuk elemen kecil, 12 untuk kontrol, 20 untuk kartu dan sheet.</p></div>
+          <div><h3>Ukuran dan jarak</h3><p>Tombol dan input setinggi 48 px. Jarak mengikuti kelipatan 4 px.</p></div>
+        </div>
+      </div>
+      <div class="comps" aria-label="Komponen">
+        <span>Tombol</span><span>Chip</span><span>Checkbox</span><span>Switch</span><span>Text field</span><span>Role selector</span><span>Kartu metrik</span><span>Baris transaksi</span><span>Stock alert</span><span>Navigasi bawah</span><span>Tab periode</span><span>Payment sheet</span><span>Banner konfirmasi</span><span>Grafik penjualan</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERI LAYAR (otomatis tampil jika ada gambar di images/screens/) -->
+  <section class="block" id="galeri" data-nav="Layar" hidden>
+    <div class="wrap">
+      <div class="cols">
+        <h2>Galeri layar</h2>
+        <div class="prose"><p id="galeri-intro">Ketuk layar untuk memperbesar.</p></div>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="Filter layar"></div>
+      <div class="grid-screens" id="grid-screens"></div>
+    </div>
+  </section>
+
+  <!-- PROTOTYPE -->
+  <section class="block proto" id="prototype" data-nav="Prototype">
+    <div class="wrap">
+      <div class="cols">
+        <h2>Coba sendiri</h2>
+        <div class="prose"><p>Prototype ini bisa diklik. Pilih alur, lalu ketuk layar seperti di ponsel.</p></div>
+      </div>
+      <div class="proto-grid" style="margin-top:40px">
+        <div>
+          <div class="picker" id="picker" role="radiogroup" aria-label="Pilih alur"></div>
+          <div class="btns">
+            <button class="btn btn-primary" id="restart" type="button">Mulai ulang</button>
+            <a class="btn btn-ghost" id="open-figma" href="#" target="_blank" rel="noopener">Buka di Figma</a>
+          </div>
+          <p class="note">Prototype tidak muncul? Pastikan file Figma diatur ke “Anyone with the link can view”.</p>
+        </div>
+        <div class="stage">
+          <div class="phone">
+            <div class="screen" id="screen">
+              <div class="start" id="start">
+                <p>Prototype dimuat saat Anda siap.</p>
+                <button class="btn btn-primary" id="play" type="button">Jalankan prototype</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEST / REFLEKSI (otomatis tampil jika diisi di js/content.js) -->
+  <section class="block" id="test" data-nav="Test" hidden>
+    <div class="wrap">
+      <div class="cols"><h2>Test dan iterasi</h2><div class="prose" id="test-intro"></div></div>
+      <div id="test-body"></div>
+    </div>
+  </section>
+
+  <section class="block" id="refleksi" data-nav="Refleksi" hidden>
+    <div class="wrap">
+      <div class="cols"><h2>Refleksi dan hasil akhir</h2><div class="prose" id="refleksi-intro"></div></div>
+      <div id="refleksi-body"></div>
+    </div>
+  </section>
+
+  <!-- KONTAK -->
+  <section class="block contact" id="kontak" data-nav="Kontak" hidden>
+    <div class="wrap cols">
+      <h2>Mari ngobrol</h2>
+      <div class="prose">
+        <p>Tertarik dengan proyek ini, atau punya produk yang perlu dirancang? Hubungi saya lewat tautan di bawah.</p>
+        <div class="links" id="links"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span id="copy"></span>
+    <span>Dirancang di Figma</span>
+  </div>
+</footer>
+
+<dialog class="lb" id="lightbox" aria-label="Gambar diperbesar">
+  <div class="lb-inner">
+    <button class="lb-btn lb-close" id="lb-close" type="button" aria-label="Tutup">✕</button>
+    <button class="lb-btn lb-prev" id="lb-prev" type="button" aria-label="Sebelumnya">‹</button>
+    <img id="lb-img" alt="">
+    <p id="lb-cap"></p>
+    <button class="lb-btn lb-next" id="lb-next" type="button" aria-label="Berikutnya">›</button>
+  </div>
+</dialog>
+
+<script src="js/config.js"></script>
+<script src="js/content.js"></script>
+<script src="js/sections.js"></script>
+<script src="js/gallery.js"></script>
+<script src="js/wireframe.js"></script>
+<script src="js/prototype.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
